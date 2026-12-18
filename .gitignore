@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+*.app/
+*.exe
+*.dll
+*.dmg
+*.zip
+*.log
+*.mp4
+stage/
+dist/
+.env*
